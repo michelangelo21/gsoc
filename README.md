@@ -1,0 +1,1 @@
+Redirect the gsoc link to https://michal-lukomski.github.io/gsoc/2021/08/23/gsoc-2021.html
